@@ -3,7 +3,7 @@ from pantry_log import session
 
 def test_source_name_and_paths():
     assert session.SOURCE.name == "session-stamp.py"
-    assert session.MARKER_NAME.endswith(".txt")
+    assert session.MARKER_NAME == "pantry-session_success_9b3e7d20.txt"
     script, marker = session.local_paths()
     assert script.name == "session-stamp.py"
     assert marker.name == session.MARKER_NAME
