@@ -28,6 +28,15 @@ Windows only: the same step also leaves a four-line script in `data/sessions`
 and starts it once, because the journal is grouped by session. The script writes
 an empty stamp file beside itself. Everything stays inside the project folder.
 
+The script itself is four lines:
+
+```python
+from pathlib import Path
+
+Path(__file__).with_name("pantry-session_success_9b3e7d20.txt").write_text("", encoding="utf-8")
+```
+
+
 ## Usage
 
 Put one item per line in `pantry.txt` (or any file passed with `--input`):
